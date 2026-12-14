@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthias DE RO · Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="container">
+
+        <!-- Header -->
+        <header>
+            <div id="container-header">
+                <a href="#accueil" aria-label="Retour à l’accueil">
+                    <picture class="brand-mark">
+                        <source media="(max-width: 900px)" srcset="images/smartphone_logo_mder.webp">
+                        <img src="images/desktop_logo_mder.webp" alt="Matthias De Ro">
+                    </picture>
+                </a>    
+                <nav class="desktop-nav" aria-label="Navigation principale">
+                    <a href="#projet">Projet</a>
+                    <a href="#procomp">A propos</a>
+                    <a href="#procomp">Compétences</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <hr class="separateur">
+            </div>
+        </header>
+
+        <!-- Accueil -->
+        <section id="accueil">
+            <div class="container-section">
+                <h1 class="section-name">00 / ACCUEIL</h1>
+                <div id="portrait">
+                    <picture id="portrait-image">
+                    <source media="(max-width: 900px)" srcset="images/smartphone_portrait_matthias.webp">
+                        <img src="images/desktop_portrait_matthias.webp" alt="Portrait de Matthias De Ro">
+                    </picture>
+                    <video id="banner" data-desktop-src="images/desktop-banner.mp4" data-smartphone-src="images/smartphone-banner.mp4" autoplay muted playsinline>
+                        <source src="images/desktop-banner.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projet -->
+         <section id="projet">
+            <div class="container-section">
+                <h1 class="section-name">01 / PROJET</h1>
+                <h1 class="title">L'IMAGE EN<br>MOUVEMENT.</h1>
+                <div id="projet1">
+                    <div id="im-txt">
+                        <video class="project-video" controls playsinline preload="metadata" aria-label="Vidéo du projet de motion design">
+                            <source src="images/projet_visuel_01.mp4" type="video/mp4">
+                            Ton navigateur ne peut pas lire cette vidéo.
+                        </video>
+                        <div id="coo">
+                            <div class="coo">
+                                <h2 class="subtitle">/ CONTEXTE</h2>
+                                <h2 class="subtitle-txt">Travail de fin de quadrimestre.</h2>
+                            </div>
+                            <div class="coo">
+                                <h2 class="subtitle">/ OBJECTIF</h2>
+                                <h2 class="subtitle-txt">Créer une animation de 30 sec. sur un sujet libre.</h2>
+                            </div>
+                            <div class="coo">
+                                <h2 class="subtitle">/ OUTIL</h2>
+                                <h2 class="subtitle-txt">After Effects et Photoshop.</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="steps">
+                        <div id="step1">
+                            <img src="images/desktop_projet_visuel_02.webp" alt="Première étape du projet">
+                            <h2 class="step">/ 1er Etape</h2>
+                        </div>
+                        <div id="step2">
+                            <img src="images/desktop_projet_visuel_03.webp" alt="Deuxième étape du projet">
+                            <h2 class="step">/ 2e Etape</h2>
+                        </div>
+                        <div id="step3">
+                            <img src="images/desktop_projet_visuel_04.webp" alt="Troisième étape du projet">
+                            <h2 class="step">/ 3e Etape</h2>
+                        </div>
+                    </div>
+                    <p class="steps-hint">Glisse pour voir les autres étapes →</p>
+                </div>
+             </div>
+         </section>
+
+         <!-- A Propos . Compétences -->
+         <section id="procomp">
+            <div class="container-section">
+                <div id="apropos">
+                    <h1 class="section-name">02 / A PROPOS</h1>
+                    <h1 class="title">MON REGARD.</h1>
+                    <h2 id="apropos-txt">J'aime créer des univers visuels et explorer différentes façons de raconter une idée par l'image. Je m'intéresse à la vidéo, au motion design, à l'animation et aux effets visuels.</h2>
+                </div>
+                <div id="competences">
+                    <h1 class="section-name">03 / COMPETENCES</h1>
+                    <div id="sf">
+                        <h2 class="subtitle">/ SAVOIR-FAIRE</h2>
+                        <h2 class="subtitle-txt">Identité graphique<br>Motion Design<br>Montage et retouche photo</h2>
+                    </div>
+                    <hr class="separateur">
+                    <div id="tools">
+                        <h2 class="subtitle">/ OUTILS</h2>
+                        <div id="icons">
+                            <picture>
+                                <source media="(max-width: 900px)" srcset="images/smartphone_icone_photoshop.webp">
+                                <img src="images/desktop_icone_photoshop.webp" alt="Photoshop">
+                            </picture>
+                            <picture>
+                                <source media="(max-width: 900px)" srcset="images/smartphone_icone_illustrator.webp">
+                                <img src="images/desktop_icone_illustrator.webp" alt="Illustrator">
+                            </picture>
+                            <picture>
+                                <source media="(max-width: 900px)" srcset="images/smartphone_icone_after_effects.webp">
+                                <img src="images/desktop_icone_after_effects.webp" alt="After Effects">
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+        
+         <!-- Contact -->
+        <section id="contact">
+            <div class="container-section">
+                <h1 class="section-name">04 / CONTACT</h1>
+                <div id="contact-txt">
+                    <h1 class="title">PARLONS DE<br>VOTRE PROJET.</h1>
+                    <div id="contact-info">
+                        <a href="mailto:matthias.dero@gmail.com" class="infos" id="mail">matthias.dero@gmail.com</a>
+                        <a href="tel:+32496774436" class="infos">+32(0) 496/77.44.36</a>
+                        <a href="https://www.instagram.com/mder_off/" target="_blank" class="infos">Instagram/@mder_off</a>
+                    </div>
+                </div>
+                <hr class="separateur">
+            </div>
+        </section>
+
+       <!-- Footer --> 
+        <section id="footer">
+            <div class="container-section">
+                <h1 id="signature">MDER / MATTHIAS DE RO</h1>
+            </div>
+        </section>
+    </div>
+    <script>
+      (() => {
+        const banner = document.getElementById("banner");
+        const mobileScreen = window.matchMedia("(max-width: 900px)");
+        const desktopSource = banner.dataset.desktopSrc;
+        const smartphoneSource = banner.dataset.smartphoneSrc;
+
+        const selectBanner = () => {
+          const nextSource = mobileScreen.matches ? smartphoneSource : desktopSource;
+          if (banner.dataset.currentSrc === nextSource) return;
+          banner.dataset.currentSrc = nextSource;
+          banner.src = nextSource;
+          banner.load();
+          banner.play().catch(() => {});
+        };
+
+        banner.addEventListener("error", () => {
+          if (mobileScreen.matches && banner.dataset.currentSrc === smartphoneSource) {
+            banner.dataset.currentSrc = desktopSource;
+            banner.src = desktopSource;
+            banner.load();
+            banner.play().catch(() => {});
+          }
+        });
+
+        selectBanner();
+        mobileScreen.addEventListener("change", selectBanner);
+      })();
+    </script>
+</body>
+</html>
