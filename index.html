@@ -149,34 +149,5 @@
             </div>
         </section>
     </div>
-    <script>
-      (() => {
-        const banner = document.getElementById("banner");
-        const mobileScreen = window.matchMedia("(max-width: 900px)");
-        const desktopSource = banner.dataset.desktopSrc;
-        const smartphoneSource = banner.dataset.smartphoneSrc;
-
-        const selectBanner = () => {
-          const nextSource = mobileScreen.matches ? smartphoneSource : desktopSource;
-          if (banner.dataset.currentSrc === nextSource) return;
-          banner.dataset.currentSrc = nextSource;
-          banner.src = nextSource;
-          banner.load();
-          banner.play().catch(() => {});
-        };
-
-        banner.addEventListener("error", () => {
-          if (mobileScreen.matches && banner.dataset.currentSrc === smartphoneSource) {
-            banner.dataset.currentSrc = desktopSource;
-            banner.src = desktopSource;
-            banner.load();
-            banner.play().catch(() => {});
-          }
-        });
-
-        selectBanner();
-        mobileScreen.addEventListener("change", selectBanner);
-      })();
-    </script>
 </body>
 </html>
