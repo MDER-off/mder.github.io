@@ -150,4 +150,28 @@
         </section>
     </div>
 </body>
+
+<script>
+  (() => {
+    const banner = document.getElementById("banner");
+    const mobileScreen = window.matchMedia("(max-width: 900px)");
+
+    const selectBanner = () => {
+      const nextSource = mobileScreen.matches
+        ? banner.dataset.smartphoneSrc
+        : banner.dataset.desktopSrc;
+
+      if (banner.dataset.currentSrc === nextSource) return;
+
+      banner.dataset.currentSrc = nextSource;
+      banner.src = nextSource;
+      banner.load();
+      banner.play();
+    };
+
+    selectBanner();
+    mobileScreen.addEventListener("change", selectBanner);
+  })();
+</script>
+
 </html>
